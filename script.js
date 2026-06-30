@@ -424,7 +424,7 @@ function initChatWidget() {
     showTyping();
 
     // GANTI URL INI DENGAN URL WEB APP GOOGLE APPS SCRIPT BOS
-    var GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwYOUR_WEB_APP_ID/exec";
+    var GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyuE4094kqVVr0GIjbWYkT1Q72s5u0LmB3srEiRM0wUgBsngdJCSfpmOJ6Ezz-HJk5R/exec";
 
     fetch(GAS_WEB_APP_URL, {
       method: "POST",
